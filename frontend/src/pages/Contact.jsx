@@ -45,7 +45,13 @@ export default function Contact() {
       setError("");
 
       await createContact(form);
-
+ // GTM event - only after successful API response
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: "form_submit_success",
+      form_name: "contact",
+    });
+      
       setSuccess("Your enquiry has been submitted successfully.");
       setForm(initialForm);
     } catch (err) {
