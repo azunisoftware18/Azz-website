@@ -12,6 +12,7 @@ import {
   Phone,
   MapPin,
 } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 export default function About() {
   const [marketing, setMarketing] = useState(false);
@@ -97,6 +98,10 @@ export default function About() {
   
   return (
     <>
+
+    <Helmet>
+            <link rel="canonical" href="https://www.azzunique.com/about" />
+          </Helmet>
       <Header />
 
       {/* ====== HERO / PURPOSE SECTION ====== */}

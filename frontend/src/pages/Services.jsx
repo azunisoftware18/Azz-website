@@ -3,6 +3,7 @@ import { Search, ClipboardList, PlugZap, Rocket } from "lucide-react";
 import { ShieldCheck, Zap, LifeBuoy, TrendingUp } from "lucide-react";
 import Header from "../components/Header/Header";
 import { useState } from "react";
+import { Helmet } from "react-helmet-async";
 
 const features = [
   {
@@ -197,6 +198,10 @@ function ServiceImage({ src, fallback, alt, title }) {
 function ServicesPage() {
   return (
     <>
+      <Helmet>
+        <link rel="canonical" href="https://www.azzunique.com/services" />
+      </Helmet>
+
       <Header />
 
       {/* =====================================================

@@ -11,6 +11,7 @@ import {
 
 import { createContact } from "../services/contact.service";
 import Header from "../components/Header/Header";
+import { Helmet } from "react-helmet-async";
 
 const initialForm = {
   name: "",
@@ -68,6 +69,9 @@ export default function Contact() {
 
   return (
     <>
+     <Helmet>
+            <link rel="canonical" href="https://www.azzunique.com/contact" />
+          </Helmet>
       <Header />
 
       <main className="min-h-screen bg-[#f6f7fb] pt-32 pb-16">

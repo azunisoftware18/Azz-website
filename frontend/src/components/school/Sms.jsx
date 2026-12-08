@@ -29,6 +29,7 @@ import {
   Users,
   X,
 } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 function Sms() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -60,7 +61,10 @@ function Sms() {
 
   return (
     <>
-      <div className="font-sans bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white">
+   <Helmet>
+            <link rel="canonical" href="https://www.azzunique.com/ERP" />
+          </Helmet>
+    <div className="font-sans bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white">
         {/* Header – same as before */}
 
         <header className="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80 transition-all shadow-sm">

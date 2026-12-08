@@ -60,7 +60,7 @@ export default function CompanyForm({ settings, onChange }) {
             value={settings.phone}
             onChange={onChange}
             className="w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
-            placeholder="+91 9876543210"
+            placeholder="+91 74120 66477"
           />
         </div>
 
@@ -75,7 +75,7 @@ export default function CompanyForm({ settings, onChange }) {
             value={settings.whatsapp}
             onChange={onChange}
             className="w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
-            placeholder="+91 9876543210"
+            placeholder="+91 74120 66477"
           />
         </div>
       </div>

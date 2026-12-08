@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import Header from "../components/Header/Header";
 import { ArrowUpRight } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 function Pricing() {
   const [service, setService] = useState("website");
@@ -147,6 +148,10 @@ function Pricing() {
 
   return (
     <>
+
+     <Helmet>
+            <link rel="canonical" href="https://www.azzunique.com/pricing" />
+          </Helmet>
       <Header />
 
       {/* =========================================================

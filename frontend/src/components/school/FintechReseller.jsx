@@ -21,6 +21,7 @@ import {
   Zap,
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
+import { Helmet } from "react-helmet-async";
 
 // ---------- Data ----------
 const services = [
@@ -190,6 +191,13 @@ export default function FintechReseller() {
   };
 
   return (
+
+    <>
+
+     <Helmet>
+            <link rel="canonical" href="https://www.azzunique.com/fintech" />
+          </Helmet>
+
     <div className="min-h-screen overflow-hidden bg-white text-slate-800">
       {/* ===== NAVBAR ===== */}
       <header className="fixed left-0 right-0 top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-slate-200/60">
@@ -865,5 +873,7 @@ export default function FintechReseller() {
         <FaWhatsapp className="text-2xl" />
       </a>
     </div>
+
+    </>
   );
 }
