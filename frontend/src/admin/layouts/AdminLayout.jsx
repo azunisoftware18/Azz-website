@@ -1,9 +1,17 @@
 import { Outlet } from "react-router-dom";
 import Sidebar from "../components/layout/Sidebar";
 import Navbar from "../components/layout/Navbar";
+import { Helmet } from "react-helmet-async";
 
 export default function AdminLayout() {
   return (
+    <>
+    <Helmet>
+        <meta
+          name="robots"
+          content="noindex, nofollow"
+        />
+      </Helmet>
     <div className="flex h-screen bg-slate-100">
       <Sidebar />
 
@@ -15,5 +23,6 @@ export default function AdminLayout() {
         </main>
       </div>
     </div>
+    </>
   );
 }
