@@ -40,6 +40,7 @@ import TicketBooking from "../components/school/TicketBooking.jsx";
 import TermofUse from "../pages/Support/TermofUse.jsx";
 import PrivacyStatement from "../pages/Support/PrivacyStatement.jsx";
 import CookiePolicy from "../pages/Support/CookiePolicy.jsx";
+import NotFound from "../pages/NotFound.jsx";
 
 export const createRouter = () => {
   return createBrowserRouter(
@@ -139,6 +140,7 @@ export const createRouter = () => {
             <Route path="/admin/gallery" element={<GalleryCMS />} />
           </Route>
         </Route>
+        <Route path="*" element={<NotFound />} />
       </>,
     ),
   );
