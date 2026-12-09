@@ -219,23 +219,23 @@ export default function Footer() {
 
             <ul className="space-y-4 text-[15px]">
               <li>
-                <AnimatedLink to="">Web Development</AnimatedLink>
+                <AnimatedLink to="/contact">Web Development</AnimatedLink>
               </li>
 
               <li>
-                <AnimatedLink to="">Software Development</AnimatedLink>
+                <AnimatedLink to="/contact">Software Development</AnimatedLink>
               </li>
 
               <li>
-                <AnimatedLink to="">UI/UX Design</AnimatedLink>
+                <AnimatedLink to="/contact">UI/UX Design</AnimatedLink>
               </li>
 
               <li>
-                <AnimatedLink to="">Digital Solutions</AnimatedLink>
+                <AnimatedLink to="/contact">Digital Solutions</AnimatedLink>
               </li>
 
               <li>
-                <AnimatedLink to="">Cloud Solutions</AnimatedLink>
+                <AnimatedLink to="/contact">Cloud Solutions</AnimatedLink>
               </li>
             </ul>
           </div>
@@ -322,6 +322,9 @@ export default function Footer() {
             </h3>
 
             <address className="text-[15px] leading-7 text-[#10154d]/60 not-italic">
+                Call Us: +91 74120 66477 <br/>
+                Email us: info@azzunique.com <br/>
+                  <br />
               78, Tech Bhawan, Tara Nagar-A, Hari Nagar, Jhotwara, Jaipur,
               Jaipur Nagar Nigam Area, Rajasthan 302012
             </address>
