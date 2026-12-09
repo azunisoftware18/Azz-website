@@ -70,6 +70,7 @@ export default function Contact() {
   return (
     <>
      <Helmet>
+      <title>Contact | Azzunique</title>
             <link rel="canonical" href="https://www.azzunique.com/contact" />
           </Helmet>
       <Header />

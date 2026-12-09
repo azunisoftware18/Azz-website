@@ -163,7 +163,7 @@ export default function Footer() {
             grid-cols-1
             gap-12
             sm:grid-cols-2
-            lg:grid-cols-3
+            lg:grid-cols-4
           "
         >
           {/* COMPANY */}
@@ -305,6 +305,26 @@ export default function Footer() {
                 </Link>
               </li>
             </ul>
+          </div>
+
+          {/* ADDRESS */}
+          <div>
+            <h3
+              className="
+                mb-7
+                text-xl
+                font-medium
+                tracking-tight
+                text-[#10154d]
+              "
+            >
+              Address
+            </h3>
+
+            <address className="text-[15px] leading-7 text-[#10154d]/60 not-italic">
+              78, Tech Bhawan, Tara Nagar-A, Hari Nagar, Jhotwara, Jaipur,
+              Jaipur Nagar Nigam Area, Rajasthan 302012
+            </address>
           </div>
         </div>
       </div>

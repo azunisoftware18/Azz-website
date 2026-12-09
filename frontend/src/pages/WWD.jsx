@@ -114,6 +114,7 @@ function WWD() {
   return (
     <>
       <Helmet>
+        <title>What We Do | Azzunique</title>
         <link rel="canonical" href="https://www.azzunique.com/whatwedo" />
       </Helmet>
       <Header />

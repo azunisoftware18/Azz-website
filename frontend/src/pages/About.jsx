@@ -100,6 +100,7 @@ export default function About() {
     <>
 
     <Helmet>
+      <title>About | Azzunique</title>
             <link rel="canonical" href="https://www.azzunique.com/about" />
           </Helmet>
       <Header />
@@ -194,9 +195,9 @@ export default function About() {
 
           {/* Arrow */}
           <div className="absolute top-6 right-6 lg:top-8 lg:right-8">
-            <div className="flex h-12 w-12 items-center justify-center rounded-full border border-white/30 bg-white/10 backdrop-blur-md text-white transition-all duration-500 group-hover:bg-[#3557ff] group-hover:border-[#3557ff] group-hover:rotate-45">
+            {/* <div className="flex h-12 w-12 items-center justify-center rounded-full border border-white/30 bg-white/10 backdrop-blur-md text-white transition-all duration-500 group-hover:bg-[#3557ff] group-hover:border-[#3557ff] group-hover:rotate-45">
               <span className="text-xl">↗</span>
-            </div>
+            </div> */}
           </div>
 
           {/* Content */}
@@ -310,9 +311,9 @@ export default function About() {
               </h3>
             </div>
 
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#f0f3ff] text-[#3557ff] transition-all duration-300 group-hover:bg-[#3557ff] group-hover:text-white">
+            {/* <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#f0f3ff] text-[#3557ff] transition-all duration-300 group-hover:bg-[#3557ff] group-hover:text-white">
               <span className="text-lg">↗</span>
-            </div>
+            </div> */}
           </div>
 
           <p className="mt-7 text-base sm:text-lg leading-8 text-[#3c3c3c]">
@@ -337,9 +338,9 @@ export default function About() {
               </h3>
             </div>
 
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#f0f3ff] text-[#3557ff] transition-all duration-300 group-hover:bg-[#3557ff] group-hover:text-white">
+            {/* <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#f0f3ff] text-[#3557ff] transition-all duration-300 group-hover:bg-[#3557ff] group-hover:text-white">
               <span className="text-lg">↗</span>
-            </div>
+            </div> */}
           </div>
 
           <p className="mt-7 text-base sm:text-lg leading-8 text-[#3c3c3c]">
@@ -412,12 +413,12 @@ export default function About() {
                   </div>
 
                   {/* Arrow */}
-                  <div className="flex h-12 w-12 items-center justify-center rounded-full border border-[#10154d]/10 text-[#10154d] transition-all duration-500 group-hover:border-[#3557ff] group-hover:bg-[#3557ff] group-hover:text-white">
+                  {/* <div className="flex h-12 w-12 items-center justify-center rounded-full border border-[#10154d]/10 text-[#10154d] transition-all duration-500 group-hover:border-[#3557ff] group-hover:bg-[#3557ff] group-hover:text-white">
                     <ArrowUpRight
                       size={20}
                       className="transition-transform duration-500 group-hover:translate-x-1 group-hover:-translate-y-1"
                     />
-                  </div>
+                  </div> */}
                 </div>
 
                 {/* Content */}

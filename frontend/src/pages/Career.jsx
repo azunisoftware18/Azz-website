@@ -258,6 +258,7 @@ function Career() {
     <>
 
      <Helmet>
+      <title>Careers | Azzunique</title>
                 <link rel="canonical" href="https://www.azzunique.com/careers" />
               </Helmet>
       <Header />

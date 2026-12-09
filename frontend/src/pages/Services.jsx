@@ -4,6 +4,7 @@ import { ShieldCheck, Zap, LifeBuoy, TrendingUp } from "lucide-react";
 import Header from "../components/Header/Header";
 import { useState } from "react";
 import { Helmet } from "react-helmet-async";
+import { Link } from "react-router-dom";
 
 const features = [
   {
@@ -199,6 +200,7 @@ function ServicesPage() {
   return (
     <>
       <Helmet>
+        <title>Services | Azzunique</title>
         <link rel="canonical" href="https://www.azzunique.com/services" />
       </Helmet>
 
@@ -569,6 +571,7 @@ function ServicesPage() {
 
               <div className="flex flex-wrap justify-center gap-4">
                 {/* Primary Button */}
+                <Link to="/contact"> 
                 <button className="group flex items-center gap-2 rounded-xl bg-[#3557ff] px-6 py-3 font-semibold text-white shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:text-[#10154d]">
                   Schedule a Free Demo
                   <ArrowRight
@@ -576,11 +579,12 @@ function ServicesPage() {
                     className="transition-transform duration-300 group-hover:translate-x-1"
                   />
                 </button>
+                </Link>
 
                 {/* Secondary Button */}
-                <button className="rounded-xl border border-white/25 bg-white/5 px-6 py-3 font-semibold text-white backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-white hover:bg-white hover:text-[#10154d]">
+                {/* <button className="rounded-xl border border-white/25 bg-white/5 px-6 py-3 font-semibold text-white backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-white hover:bg-white hover:text-[#10154d]">
                   Talk to Sales
-                </button>
+                </button> */}
               </div>
             </div>
           </div>
