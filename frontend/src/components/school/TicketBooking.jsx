@@ -252,6 +252,7 @@ export default function TicketBooking() {
   return (
     <>
       <Helmet>
+         <title>Ticket | Azzunique</title>
         <link rel="canonical" href="https://www.azzunique.com/ticket" />
       </Helmet>
 
@@ -291,7 +292,6 @@ export default function TicketBooking() {
                 {[
                   ["Explore", "explore"],
                   ["Features", "features"],
-                  ["Resellers", "resellers"],
                   ["Dashboard", "dashboard"],
                   ["FAQ", "faq"],
                 ].map(([label, id]) => (
@@ -361,7 +361,6 @@ export default function TicketBooking() {
                   {[
                     ["Explore", "explore"],
                     ["Features", "features"],
-                    ["Resellers", "resellers"],
                     ["Dashboard", "dashboard"],
                     ["FAQ", "faq"],
                     ["Contact", "contact"],
@@ -657,10 +656,10 @@ export default function TicketBooking() {
                       </div>
                     </div>
 
-                    <button className="flex items-center gap-2 rounded-full bg-[#171717] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#ef5b2a]">
+                    {/* <button className="flex items-center gap-2 rounded-full bg-[#171717] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#ef5b2a]">
                       View Tickets
                       <ArrowRight size={14} />
-                    </button>
+                    </button> */}
                   </div>
                 </div>
               ))}
@@ -1091,12 +1090,12 @@ export default function TicketBooking() {
             Features
           </button>
 
-          <button
-            onClick={() => scrollTo("resellers")}
-            className="transition-colors hover:text-[#ef5b2a]"
-          >
-            Resellers
-          </button>
+          // <button
+          //   onClick={() => scrollTo("resellers")}
+          //   className="transition-colors hover:text-[#ef5b2a]"
+          // >
+          //   Resellers
+          // </button>
 
           <button
             onClick={() => scrollTo("dashboard")}

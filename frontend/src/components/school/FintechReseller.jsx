@@ -195,6 +195,7 @@ export default function FintechReseller() {
     <>
 
      <Helmet>
+      <title>Fintech | Azzunique</title>
             <link rel="canonical" href="https://www.azzunique.com/fintech" />
           </Helmet>
 

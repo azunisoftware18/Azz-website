@@ -177,6 +177,12 @@ function Career() {
     },
 
     {
+      name: "Tahir Khan",
+      role: "Mobile Application Developer",
+      photo: "/images/tahir.jpeg",
+    },
+
+    {
       name: "Alok",
       role: "Full Stack Developer",
       photo: "/images/Alok.jpeg",
@@ -387,6 +393,8 @@ function Career() {
                     <img
                       src={member.photo}
                       alt={member.name}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     />
 

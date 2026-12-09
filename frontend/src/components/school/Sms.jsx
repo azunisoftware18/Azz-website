@@ -30,6 +30,7 @@ import {
   X,
 } from "lucide-react";
 import { Helmet } from "react-helmet-async";
+import { Link } from "react-router-dom";
 
 function Sms() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -61,10 +62,11 @@ function Sms() {
 
   return (
     <>
-   <Helmet>
-            <link rel="canonical" href="https://www.azzunique.com/ERP" />
-          </Helmet>
-    <div className="font-sans bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white">
+      <Helmet>
+        <title>ERP | Azzunique</title>
+        <link rel="canonical" href="https://www.azzunique.com/ERP" />
+      </Helmet>
+      <div className="font-sans bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white">
         {/* Header – same as before */}
 
         <header className="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80 transition-all shadow-sm">
@@ -141,13 +143,12 @@ function Sms() {
                   <span className="hidden md:inline">+91 74120 66477</span>
                 </a>
 
-                <button
-                  onClick={openModal}
-                  className="bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-lg shadow-brand-500/25 hover:shadow-brand-500/40 hover:-translate-y-0.5 transition-all flex items-center gap-2"
-                >
-                  <FaCalendarCheck className="text-xs" />
-                  <span>Book Free Demo</span>
-                </button>
+                <Link to="/contact">
+                  <button className="bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-lg shadow-brand-500/25 hover:shadow-brand-500/40 hover:-translate-y-0.5 transition-all flex items-center gap-2">
+                    <FaCalendarCheck className="text-xs" />
+                    <span>Book Free Demo</span>
+                  </button>
+                </Link>
 
                 <button
                   onClick={toggleMobileMenu}
@@ -238,13 +239,12 @@ function Sms() {
                 parent communication.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-                <button
-                  onClick={openModal}
-                  className="w-full sm:w-auto px-8 py-4 bg-brand-600 hover:bg-brand-700 text-white font-bold text-base rounded-2xl shadow-xl shadow-brand-500/30 hover:shadow-brand-500/50 hover:-translate-y-0.5 transition-all flex items-center justify-center gap-3"
-                >
-                  <span>Schedule a Personalized Demo</span>
-                  <FaCalendarCheck className="text-sm" />
-                </button>
+                <Link to="/contact">
+                  <button className="w-full sm:w-auto px-8 py-4 bg-brand-600 hover:bg-brand-700 text-white font-bold text-base rounded-2xl shadow-xl shadow-brand-500/30 hover:shadow-brand-500/50 hover:-translate-y-0.5 transition-all flex items-center justify-center gap-3">
+                    <span>Schedule a Personalized Demo</span>
+                    <FaCalendarCheck className="text-sm" />
+                  </button>
+                </Link>
                 <a
                   href="https://wa.me/917412066477?text=Hi%20Azzunique,%20I%20would%20like%20to%20get%20a%20demo%20and%20pricing%20details%20for%20school%20management%20system."
                   target="_blank"
@@ -632,12 +632,12 @@ function Sms() {
                     Parents, Teachers, and Drivers.
                   </p>
                 </div>
-                <button
+                {/* <button
                   onClick={openModal}
                   className="w-full bg-white text-slate-900 font-bold py-3 rounded-xl hover:bg-slate-100 transition-colors text-sm shadow"
                 >
                   Explore Full Feature Matrix
-                </button>
+                </button> */}
               </div>
             </div>
           </div>
@@ -878,12 +878,14 @@ function Sms() {
                 </div>
               </div>
               <div className="mt-8 text-center">
-                <button
-                  onClick={openModal}
-                  className="px-8 py-3.5 bg-brand-600 hover:bg-brand-500 text-white font-bold rounded-xl shadow-lg transition-all"
-                >
-                  Get Custom Proposal For Your School
-                </button>
+                <Link to="/contact">
+                  <button
+                    // onClick={openModal}
+                    className="px-8 py-3.5 bg-brand-600 hover:bg-brand-500 text-white font-bold rounded-xl shadow-lg transition-all"
+                  >
+                    Get Custom Proposal For Your School
+                  </button>
+                </Link>
               </div>
             </div>
           </div>
@@ -1142,12 +1144,14 @@ function Sms() {
               with Azzunique School ERP.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-              <button
-                onClick={openModal}
-                className="w-full sm:w-auto px-8 py-4 bg-white text-slate-900 hover:bg-slate-100 font-extrabold text-base rounded-2xl shadow-xl transition-all"
-              >
-                Book Free Live Guided Demo
-              </button>
+              <Link to="/contact">
+                <button
+                  // onClick={openModal}
+                  className="w-full sm:w-auto px-8 py-4 bg-white text-slate-900 hover:bg-slate-100 font-extrabold text-base rounded-2xl shadow-xl transition-all"
+                >
+                  Book Free Live Guided Demo
+                </button>
+              </Link>
               <a
                 href="tel:+917412066477"
                 className="w-full sm:w-auto px-8 py-4 bg-brand-800/60 border border-brand-400/40 hover:bg-brand-800 text-white font-bold text-base rounded-2xl transition-all flex items-center justify-center gap-2"

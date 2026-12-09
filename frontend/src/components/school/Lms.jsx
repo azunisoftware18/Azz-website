@@ -266,6 +266,7 @@ export default function Lms() {
   return (
     <>
       <Helmet>
+         <title>LMS | Azzunique</title>
         <link rel="canonical" href="https://www.azzunique.com/lms" />
       </Helmet>
 
