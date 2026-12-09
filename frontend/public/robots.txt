@@ -1,1 +1,5 @@
-robots
+File: public/robots.txt
+Replace everything in it with this. This file will not need any change in future:
+User-agent: *
+Disallow: /admin
+Allow: /
