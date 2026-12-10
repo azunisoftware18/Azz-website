@@ -35,4 +35,7 @@ export default defineConfig({
     host: "0.0.0.0",
     allowedHosts: ["azzunique.com", "www.azzunique.com"],
   },
+  launchOptions: {
+    args: ["--no-sandbox", "--disable-setuid-sandbox"],
+  },
 });
