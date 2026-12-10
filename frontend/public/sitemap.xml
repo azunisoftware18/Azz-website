@@ -1,1 +1,18 @@
-sitemap
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://azzunique.com/</loc></url>
+  <url><loc>https://azzunique.com/about</loc></url>
+  <url><loc>https://azzunique.com/services</loc></url>
+  <url><loc>https://azzunique.com/whatwedo</loc></url>
+  <url><loc>https://azzunique.com/erp</loc></url>
+  <url><loc>https://azzunique.com/fintech</loc></url>
+  <url><loc>https://azzunique.com/lms</loc></url>
+  <url><loc>https://azzunique.com/ticket</loc></url>
+  <url><loc>https://azzunique.com/pricing</loc></url>
+  <url><loc>https://azzunique.com/careers</loc></url>
+  <url><loc>https://azzunique.com/blog</loc></url>
+  <url><loc>https://azzunique.com/contact</loc></url>
+  <url><loc>https://azzunique.com/privacy</loc></url>
+  <url><loc>https://azzunique.com/terms</loc></url>
+  <url><loc>https://azzunique.com/cookie-policy</loc></url>
+</urlset>
