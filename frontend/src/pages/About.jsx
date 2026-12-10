@@ -12,7 +12,7 @@ import {
   Phone,
   MapPin,
 } from "lucide-react";
-import { Helmet } from "react-helmet-async";
+import Seo from "../components/Seo.jsx";
 
 export default function About() {
   const [marketing, setMarketing] = useState(false);
@@ -99,10 +99,7 @@ export default function About() {
   return (
     <>
 
-    <Helmet>
-      <title>About | Azzunique</title>
-            <link rel="canonical" href="https://www.azzunique.com/about" />
-          </Helmet>
+    <Seo title="About | Azzunique" />
       <Header />
 
       {/* ====== HERO / PURPOSE SECTION ====== */}

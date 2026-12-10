@@ -18,7 +18,7 @@ import {
   CheckCircle,
 } from "lucide-react";
 import Header from "../components/Header/Header";
-import { Helmet } from "react-helmet-async";
+import Seo from "../components/Seo";
 
 function WWD() {
   const services = [
@@ -113,10 +113,7 @@ function WWD() {
 
   return (
     <>
-      <Helmet>
-        <title>What We Do | Azzunique</title>
-        <link rel="canonical" href="https://www.azzunique.com/whatwedo" />
-      </Helmet>
+      <Seo title="What We Do | Azzunique" />
       <Header />
 
       {/* ===== HERO ===== */}

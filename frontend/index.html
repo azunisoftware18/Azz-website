@@ -3,24 +3,61 @@
   <head>
     <meta charset="UTF-8" />
     <!-- Google Tag Manager -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5288QPCQ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-<!-- End Google Tag Manager -->
+    <script>
+      if (!navigator.webdriver) {
+        var gtmScript = document.createElement("script");
+        gtmScript.async = true;
+        gtmScript.src =
+          "https://www.googletagmanager.com/gtm.js?id=GTM-5288QPCQ";
+        document.head.appendChild(gtmScript);
+      }
+    </script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+    </script>
+    <!-- End Google Tag Manager -->
 
-<!-- Google Search Console verification -->
-<meta name="google-site-verification" content="eIQ-r0jygwiPjCiwyj3587vBe4U9fCzDuX21ARaoZLM" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Azzunique",
+        "url": "https://azzunique.com/",
+        "logo": "https://azzunique.com/images/logo.png",
+        "email": "info@azzunique.com",
+        "telephone": "+91-7412066477",
+        "sameAs": [
+          "https://www.facebook.com/azzuniquesoftware",
+          "https://in.linkedin.com/company/azzunique-software",
+          "https://www.instagram.com/azzuniquesoftware/",
+          "https://x.com/Azzunique_"
+        ]
+      }
+    </script>
+
+    <!-- Google Search Console verification -->
+    <meta
+      name="google-site-verification"
+      content="eIQ-r0jygwiPjCiwyj3587vBe4U9fCzDuX21ARaoZLM"
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/jpeg" href="/fav.jpeg" />
-    <title>Azzunique</title>
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5288QPCQ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-5288QPCQ"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

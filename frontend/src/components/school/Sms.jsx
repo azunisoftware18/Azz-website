@@ -29,8 +29,8 @@ import {
   Users,
   X,
 } from "lucide-react";
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
+import Seo from "../Seo";
 
 function Sms() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -62,10 +62,7 @@ function Sms() {
 
   return (
     <>
-      <Helmet>
-        <title>ERP | Azzunique</title>
-        <link rel="canonical" href="https://www.azzunique.com/ERP" />
-      </Helmet>
+       <Seo title="ERP | Azzunique" />
       <div className="font-sans bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white">
         {/* Header – same as before */}
 

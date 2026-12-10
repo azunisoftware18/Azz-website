@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { login } from "../../../services/auth.service";
-import { Helmet } from "react-helmet-async";
 
 export default function Login() {
   const navigate = useNavigate();
@@ -44,12 +43,7 @@ export default function Login() {
 
   return (
     <>
-       <Helmet>
-        <meta
-          name="robots"
-          content="noindex, nofollow"
-        />
-      </Helmet>
+      
     <div className="flex min-h-screen items-center justify-center bg-gray-100">
       <div className="w-full max-w-md rounded-lg bg-white p-8 shadow-lg">
         <h1 className="mb-6 text-center text-3xl font-bold">

@@ -20,7 +20,7 @@ import {
   X,
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
-import { Helmet } from "react-helmet-async";
+import Seo from "../Seo";
 
 /* =========================================================
    DATA
@@ -251,11 +251,7 @@ export default function TicketBooking() {
 
   return (
     <>
-      <Helmet>
-         <title>Ticket | Azzunique</title>
-        <link rel="canonical" href="https://www.azzunique.com/ticket" />
-      </Helmet>
-
+      <Seo title="Ticket | Azzunique" />
       <div className="min-h-screen overflow-x-hidden bg-[#fffdfb] text-[#171717]">
         {/* =====================================================
           NAVBAR

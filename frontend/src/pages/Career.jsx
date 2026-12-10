@@ -20,7 +20,7 @@ import {
   ChartNoAxesCombined,
 } from "lucide-react";
 import Header from "../components/Header/Header.jsx";
-import { Helmet } from "react-helmet-async";
+import Seo from "../components/Seo.jsx";
 
 function Career() {
   const [visibleJobs, setVisibleJobs] = useState(3);
@@ -263,10 +263,7 @@ function Career() {
   return (
     <>
 
-     <Helmet>
-      <title>Careers | Azzunique</title>
-                <link rel="canonical" href="https://www.azzunique.com/careers" />
-              </Helmet>
+     <Seo title="Careers | Azzunique" />
       <Header />
       <div className="min-h-screen bg-slate-50/80">
         {/* ===== HERO ===== */}

@@ -2,7 +2,7 @@ import { Outlet, useLocation } from "react-router-dom";
 import Footer from "../components/Footer/Footer";
 import FloatingContactActions from "../components/FloatingContactActions";
 
-const HIDE_FOOTER_ON = ["/ERP", "/lms", "/ticket", "/fintech"];
+const HIDE_FOOTER_ON = ["/erp", "/lms", "/ticket", "/fintech"];
 
 const PublicLayout = () => {
   const location = useLocation();

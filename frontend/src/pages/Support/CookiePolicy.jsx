@@ -1,13 +1,11 @@
 import React from "react";
 import Header from "../../components/Header/Header";
-import { Helmet } from "react-helmet-async";
+import Seo from "../../components/Seo";
 
 function CookiePolicy() {
   return (
     <>
-      <Helmet>
-        <link rel="canonical" href="https://www.azzunique.com/cookie-policy" />
-      </Helmet>
+      <Seo title="Cookie Policy | Azzunique" />
       <Header />
 
       <div className="min-h-screen bg-white text-[#10154d]">

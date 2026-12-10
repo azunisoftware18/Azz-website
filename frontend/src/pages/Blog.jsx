@@ -10,6 +10,7 @@ import {
   Calendar,
 } from "lucide-react";
 import Header from "../components/Header/Header";
+import Seo from "../components/Seo";
 
 function BlogPage() {
   // ---------- Data ----------
@@ -39,8 +40,7 @@ function BlogPage() {
       title: "React vs Next.js in 2026",
       author: "Admin",
       date: "15 June 2026",
-      image:
-        "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1600",
+      image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1600",
       description:
         "Choosing between React and Next.js depends on your project requirements and scalability needs.",
     },
@@ -89,8 +89,8 @@ function BlogPage() {
   const saveEdit = () => {
     setComments(
       comments.map((item) =>
-        item.id === editingId ? { ...item, text: editText } : item
-      )
+        item.id === editingId ? { ...item, text: editText } : item,
+      ),
     );
     setEditingId(null);
   };
@@ -111,6 +111,7 @@ function BlogPage() {
   // ---------- Render ----------
   return (
     <>
+      <Seo title="Blog | Azzunique" canonicalPath="/blog" />
       <Header />
 
       {/* ===== HERO ===== */}
@@ -196,9 +197,9 @@ function BlogPage() {
               <div className="prose prose-lg max-w-none text-gray-700">
                 <p>{selectedBlog.description}</p>
                 <p>
-                  Modern businesses increasingly rely on AI, automation,
-                  cloud technologies, and scalable architectures to improve
-                  efficiency and deliver exceptional digital experiences.
+                  Modern businesses increasingly rely on AI, automation, cloud
+                  technologies, and scalable architectures to improve efficiency
+                  and deliver exceptional digital experiences.
                 </p>
                 <p>
                   Stay ahead of the curve by embracing innovative technologies
@@ -243,7 +244,10 @@ function BlogPage() {
             {/* Comments List */}
             <div className="space-y-6">
               {comments.map((item) => (
-                <div key={item.id} className="border-b border-gray-100 pb-6 last:border-0">
+                <div
+                  key={item.id}
+                  className="border-b border-gray-100 pb-6 last:border-0"
+                >
                   <div className="flex items-start gap-4">
                     <div className="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center text-gray-600 font-semibold">
                       {item.name.charAt(0).toUpperCase()}

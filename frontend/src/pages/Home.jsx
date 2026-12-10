@@ -12,7 +12,7 @@ import Services from "../components/Services";
 import Career from "../components/Career";
 import TiltCard from "../components/TiltCard.jsx";
 import Header from "../components/Header/Header.jsx";
-import { Helmet } from "react-helmet-async";
+import Seo from "../components/Seo.jsx";
 
 const slides = [
   {
@@ -87,11 +87,7 @@ function Home() {
 
   return (
     <>
-      <Helmet>
-        <title>Home | Azzunique</title>
-
-        <link rel="canonical" href="https://www.azzunique.com/" />
-      </Helmet>
+    <Seo title="Home | Azzunique" />
 
       <Header videoSrc="/videos/vi.mp4" />
 

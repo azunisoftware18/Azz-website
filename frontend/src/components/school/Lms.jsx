@@ -27,7 +27,7 @@ import {
   X,
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
-import { Helmet } from "react-helmet-async";
+import Seo from "../Seo";
 
 /* =========================================================
    DATA
@@ -265,11 +265,7 @@ export default function Lms() {
 
   return (
     <>
-      <Helmet>
-         <title>LMS | Azzunique</title>
-        <link rel="canonical" href="https://www.azzunique.com/lms" />
-      </Helmet>
-
+     <Seo title="LMS | Azzunique" />
       <div className="min-h-screen overflow-x-hidden bg-[#f7f9fc] text-[#10154d]">
         {/* =====================================================
           NAVBAR

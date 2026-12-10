@@ -1,8 +1,10 @@
 import { Link } from "react-router-dom";
+import Seo from "../components/Seo";
 
 const NotFound = () => {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center">
+      <Seo title="Page Not Found | Azzunique" noindex />
       <h1 className="text-7xl font-bold">404</h1>
 
       <h2 className="text-2xl font-semibold mt-4">

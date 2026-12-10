@@ -11,7 +11,7 @@ import {
 
 import { createContact } from "../services/contact.service";
 import Header from "../components/Header/Header";
-import { Helmet } from "react-helmet-async";
+import Seo from "../components/Seo";
 
 const initialForm = {
   name: "",
@@ -46,13 +46,14 @@ export default function Contact() {
       setError("");
 
       await createContact(form);
- // GTM event - only after successful API response
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({
-      event: "form_submit_success",
-      form_name: "contact",
-    });
-      
+      // GTM event - only after successful API response
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: "form_submit_success",
+        form_name: "contact",
+      });
+
+
       setSuccess("Your enquiry has been submitted successfully.");
       setForm(initialForm);
     } catch (err) {
@@ -69,10 +70,7 @@ export default function Contact() {
 
   return (
     <>
-     <Helmet>
-      <title>Contact | Azzunique</title>
-            <link rel="canonical" href="https://www.azzunique.com/contact" />
-          </Helmet>
+      <Seo title="Contact | Azzunique" canonicalPath="/contact" />
       <Header />
 
       <main className="min-h-screen bg-[#f6f7fb] pt-32 pb-16">
@@ -144,7 +142,7 @@ export default function Contact() {
                         <p className="text-sm text-gray-400">Call us</p>
 
                         <a
-                          href="tel:+91 7412066477"
+                          href="tel:+917412066477"
                           className="font-medium text-white transition hover:text-blue-400"
                         >
                           +91 74120 66477
