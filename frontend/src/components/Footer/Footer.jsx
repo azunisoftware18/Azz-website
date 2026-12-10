@@ -281,7 +281,7 @@ export default function Footer() {
                   onClick={scrollToTop}
                   className="text-[#10154d]/60 transition-colors duration-300 hover:text-[#3557ff]"
                 >
-                  Cookie Policy
+                  Cookie Policy 
                 </Link>
               </li>
 
