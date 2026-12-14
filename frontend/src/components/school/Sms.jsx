@@ -736,7 +736,7 @@ function Sms() {
                             AZ
                           </div>
                           <span className="text-xs font-bold text-slate-800">
-                            St. Xavier School
+                            Aadhishala School
                           </span>
                         </div>
                         <i className="fa-solid fa-bell text-slate-400 text-xs"></i>
