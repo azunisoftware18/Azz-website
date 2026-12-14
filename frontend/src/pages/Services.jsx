@@ -97,7 +97,7 @@ const services = [
     fallback: imagePlaceholders.school,
 
     description:
-      "An end-to-end platform designed to simplify admissions, academics, fees, attendance, examinations, and school communication. Unifin School brings administrators, teachers, students, and parents onto a single connected platform—replacing manual paperwork and scattered systems with streamlined workflows, real-time information, and better visibility across the institution.",
+      "An end-to-end platform designed to simplify admissions, academics, fees, attendance, examinations, and school communication. Aadishala School brings administrators, teachers, students, and parents onto a single connected platform—replacing manual paperwork and scattered systems with streamlined workflows, real-time information, and better visibility across the institution.",
     features: [
       "Online admissions & enrollment",
       "Fee management & online collection",
