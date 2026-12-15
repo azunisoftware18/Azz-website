@@ -818,9 +818,6 @@ export default function FintechReseller() {
           <div className="mx-auto max-w-7xl px-6 py-8 lg:px-8">
             <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
               <div>
-                <div className="text-sm font-semibold text-slate-800">
-                  Unifin
-                </div>
                 <div className="mt-1 text-xs text-slate-400">
                   Fintech infrastructure for modern financial networks.
                 </div>
@@ -854,7 +851,7 @@ export default function FintechReseller() {
               </div>
 
               <div className="text-xs text-slate-400">
-                © {new Date().getFullYear()} Unifin. All Rights Reserved.
+                © {new Date().getFullYear()} All Rights Reserved.
               </div>
             </div>
           </div>

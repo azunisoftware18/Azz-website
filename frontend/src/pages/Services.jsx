@@ -62,7 +62,7 @@ const steps = [
 const testimonials = [
   {
     quote:
-      "We replaced four vendors with Unifin and cut our reconciliation time by 80%.",
+      "We replaced four vendors  and cut our reconciliation time by 80%.",
     name: "Priya Menon",
     role: "CFO, Greenfield Schools Group",
   },
@@ -129,7 +129,7 @@ const services = [
     image: "/images/ticket.png",
     fallback: imagePlaceholders.ticket,
     description:
-      "A comprehensive, scalable platform built to simplify the complete ticketing journey — from searching and seat selection to booking, payment, confirmation, and post-booking management. Unifin Ticket Booking System centralizes inventory, schedules, customer bookings, payments, and operational workflows in one streamlined platform.",
+      "A comprehensive, scalable platform built to simplify the complete ticketing journey — from searching and seat selection to booking, payment, confirmation, and post-booking management. Parchikat Ticket Booking System centralizes inventory, schedules, customer bookings, payments, and operational workflows in one streamlined platform.",
     features: [
       "Online ticket search & real-time availability",
       "Event, travel & schedule management",
@@ -146,7 +146,7 @@ const services = [
     fallback: imagePlaceholders.fintech,
     reverse: true,
     description:
-      "Power digital payments, settlements, and compliance with a single, secure financial backbone. Unifin Fintech handles transaction processing, KYC, fraud checks, and API integrations so your team can launch new financial products without rebuilding core infrastructure.",
+      "Power digital payments, settlements, and compliance with a single, secure financial backbone. Fintech handles transaction processing, KYC, fraud checks, and API integrations so your team can launch new financial products without rebuilding core infrastructure.",
     features: [
       "PCI-DSS compliant digital payments",
       "Real-time settlement & reconciliation",
@@ -162,7 +162,7 @@ const services = [
   //   fallback: imagePlaceholders.payout,
   //   reverse: true,
   //   description:
-  //     "Originate, approve, and service loans on a workflow engine built for lenders. Unifin LMS digitizes the full lending lifecycle — from application and credit checks to disbursement and collections — cutting turnaround time from weeks to hours while keeping your portfolio risk and compliance under control.",
+  //     "Originate, approve, and service loans on a workflow engine built for lenders.LMS digitizes the full lending lifecycle — from application and credit checks to disbursement and collections — cutting turnaround time from weeks to hours while keeping your portfolio risk and compliance under control.",
   //   features: [
   //     "Digital loan origination & e-KYC",
   //     "Configurable approval workflows",
@@ -559,11 +559,6 @@ function ServicesPage() {
                   across finance, education & support?
                 </span>
               </h2>
-
-              <p className="mx-auto mb-10 max-w-2xl text-base leading-7 text-white/65 sm:text-lg">
-                See Unifin in action with a free 30-minute demo tailored to your
-                organization.
-              </p>
 
               <div className="flex flex-wrap justify-center gap-4">
                 {/* Primary Button */}
