@@ -792,14 +792,14 @@ export default function FintechReseller() {
 
                 <div className="flex flex-col gap-3 sm:flex-row lg:flex-col">
                   <a
-                    href="tel:+919876543210"
+                    href="tel:+917412066477"
                     className="flex items-center justify-center gap-3 rounded-full bg-slate-800 px-7 py-4 text-sm font-semibold text-white transition hover:bg-slate-700"
                   >
                     <Phone size={18} />
                     +91 74120 66477
                   </a>
                   <a
-                    href="https://wa.me/919876543210?text=Hi%2C%20I%20would%20like%20a%20demo%20of%20your%20Fintech%20Reseller%20Platform."
+                    href="https://wa.me/917412066477?text=Hi%2C%20I%20would%20like%20a%20demo%20of%20your%20Fintech%20Reseller%20Platform."
                     target="_blank"
                     rel="noreferrer"
                     className="flex items-center justify-center gap-3 rounded-full bg-indigo-600 px-7 py-4 text-sm font-semibold text-white transition hover:bg-indigo-700 shadow-lg shadow-indigo-200/50"

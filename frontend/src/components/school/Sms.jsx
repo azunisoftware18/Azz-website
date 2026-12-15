@@ -1358,7 +1358,7 @@ function Sms() {
                     <input
                       type="tel"
                       required
-                      placeholder="+91 98765 00000"
+                      placeholder="917412066477"
                       className="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 text-sm outline-none"
                     />
                   </div>

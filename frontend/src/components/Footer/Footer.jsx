@@ -219,23 +219,19 @@ export default function Footer() {
 
             <ul className="space-y-4 text-[15px]">
               <li>
-                <AnimatedLink to="/contact">Web Development</AnimatedLink>
+                <AnimatedLink to="/whatwedo">Web Development</AnimatedLink>
               </li>
 
               <li>
-                <AnimatedLink to="/contact">Software Development</AnimatedLink>
+                <AnimatedLink to="/services">Software Development</AnimatedLink>
               </li>
 
               <li>
-                <AnimatedLink to="/contact">UI/UX Design</AnimatedLink>
+                <AnimatedLink to="/whatwedo">UI/UX Design</AnimatedLink>
               </li>
 
               <li>
-                <AnimatedLink to="/contact">Digital Solutions</AnimatedLink>
-              </li>
-
-              <li>
-                <AnimatedLink to="/contact">Cloud Solutions</AnimatedLink>
+                <AnimatedLink to="/whatwedo">Digital Solutions</AnimatedLink>
               </li>
             </ul>
           </div>
