@@ -105,7 +105,7 @@ const services = [
       "Parent-teacher communication portal",
       "Timetable & exam management",
     ],
-    link: "ERP",
+    link: "erp",
   },
   {
     title: "Loan Management System",
