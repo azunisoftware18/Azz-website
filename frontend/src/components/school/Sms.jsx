@@ -62,7 +62,7 @@ function Sms() {
 
   return (
     <>
-      <Seo breadcrumb="School Management Software"
+      <Seo breadcrumb="Aadishala ERP"
         title="Aadishala School ERP Software: Book a Free Demo | Azzunique"
         description="Aadishala ERP by Azzunique: fees, attendance, exams, timetable, payroll, GPS transport and a branded parent app for schools. Book a free live demo."
       />
