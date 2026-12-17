@@ -61,8 +61,7 @@ const steps = [
 
 const testimonials = [
   {
-    quote:
-      "We replaced four vendors  and cut our reconciliation time by 80%.",
+    quote: "We replaced four vendors  and cut our reconciliation time by 80%.",
     name: "Priya Menon",
     role: "CFO, Greenfield Schools Group",
   },
@@ -199,7 +198,10 @@ function ServiceImage({ src, fallback, alt, title }) {
 function ServicesPage() {
   return (
     <>
-      <Seo title="Services | Azzunique" />
+      <Seo breadcrumb="Services"
+        title="Software Development Services in Jaipur | Azzunique"
+        description="School management, loan management, ticket booking and fintech software from Azzunique, Jaipur. Custom built, easy to use and supported by our team."
+      />
       <Header />
 
       {/* =====================================================
@@ -226,12 +228,9 @@ function ServicesPage() {
                   </span>
                 </div>
 
-                <h2 className="text-4xl font-light leading-[1.05] tracking-tight text-[#10154d] sm:text-5xl lg:text-6xl">
-                  Solutions that turn
-                  <span className="block font-medium text-[#3557ff]">
-                    ideas into impact.
-                  </span>
-                </h2>
+                <h1 className="text-4xl font-light leading-[1.05] tracking-tight text-[#10154d] sm:text-5xl lg:text-6xl">
+                  Software Development  <br />Services & <br /> Products
+                </h1>
               </div>
 
               {/* Description */}
@@ -562,14 +561,14 @@ function ServicesPage() {
 
               <div className="flex flex-wrap justify-center gap-4">
                 {/* Primary Button */}
-                <Link to="/contact"> 
-                <button className="group flex items-center gap-2 rounded-xl bg-[#3557ff] px-6 py-3 font-semibold text-white shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:text-[#10154d]">
-                  Schedule a Free Demo
-                  <ArrowRight
-                    size={18}
-                    className="transition-transform duration-300 group-hover:translate-x-1"
-                  />
-                </button>
+                <Link to="/contact">
+                  <button className="group flex items-center gap-2 rounded-xl bg-[#3557ff] px-6 py-3 font-semibold text-white shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:text-[#10154d]">
+                    Schedule a Free Demo
+                    <ArrowRight
+                      size={18}
+                      className="transition-transform duration-300 group-hover:translate-x-1"
+                    />
+                  </button>
                 </Link>
 
                 {/* Secondary Button */}

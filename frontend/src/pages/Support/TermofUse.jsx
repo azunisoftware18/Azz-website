@@ -5,7 +5,10 @@ import Seo from "../../components/Seo";
 function TermofUse() {
   return (
     <>
-    <Seo title="Terms of Use | Azzunique" />
+      <Seo breadcrumb="Terms of Use"
+        title="Terms of Use | Azzunique"
+        description="Terms and conditions for using azzunique.com and the services of Azzunique Software Private Limited, Jaipur. Please read before using our site."
+      />
       <Header />
       <div className="min-h-screen bg-white text-gray-800">
         {/* Hero Section */}

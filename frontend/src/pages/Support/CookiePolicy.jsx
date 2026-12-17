@@ -5,7 +5,10 @@ import Seo from "../../components/Seo";
 function CookiePolicy() {
   return (
     <>
-      <Seo title="Cookie Policy | Azzunique" />
+      <Seo breadcrumb="Cookie Policy"
+        title="Cookie Policy | Azzunique"
+        description="Learn which cookies and tracking tools azzunique.com uses, why we use them and how you can manage your cookie choices in your browser settings."
+      />
       <Header />
 
       <div className="min-h-screen bg-white text-[#10154d]">

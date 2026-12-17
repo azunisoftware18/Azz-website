@@ -265,7 +265,10 @@ export default function Lms() {
 
   return (
     <>
-     <Seo title="LMS | Azzunique" />
+     <Seo  breadcrumb="Loan Management Software"
+     title="Loan Management Software for NBFC & MFI | Azzunique"
+     description="Loan management software for NBFCs, microfinance and Section 8 companies. Manage onboarding, e-KYC, approvals, disbursement and EMI collection."
+     />
       <div className="min-h-screen overflow-x-hidden bg-[#f7f9fc] text-[#10154d]">
         {/* =====================================================
           NAVBAR
@@ -1326,7 +1329,7 @@ export default function Lms() {
             <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
               <div>
                 <div className="text-base font-semibold text-[#10154d]">
-                  Loan<span className="text-[#3557ff]">Flow</span>
+                  LMS
                 </div>
 
                 <p className="mt-1 text-xs text-[#7c8499]">

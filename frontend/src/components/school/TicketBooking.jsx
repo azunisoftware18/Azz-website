@@ -251,7 +251,11 @@ export default function TicketBooking() {
 
   return (
     <>
-      <Seo title="Ticket | Azzunique" />
+      <Seo breadcrumb="Ticket Booking Software"
+        title="Ticket Booking Software for Parks & Events | Azzunique"
+        description="Online ticket booking and management software with real-time availability, QR e-tickets, seat selection and reports for parks, museums and events."
+      />
+
       <div className="min-h-screen overflow-x-hidden bg-[#fffdfb] text-[#171717]">
         {/* =====================================================
           NAVBAR

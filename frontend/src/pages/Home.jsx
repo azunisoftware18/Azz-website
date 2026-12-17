@@ -87,7 +87,10 @@ function Home() {
 
   return (
     <>
-    <Seo title="Home | Azzunique" />
+      <Seo
+        title="Software Development Company in Jaipur | Azzunique"
+        description="Azzunique is a software development company in Jaipur building websites, mobile apps, school ERP and custom software for businesses across India. Since 2021."
+      />
 
       <Header videoSrc="/videos/vi.mp4" />
 

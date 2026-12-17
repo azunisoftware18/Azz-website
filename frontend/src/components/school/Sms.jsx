@@ -62,7 +62,11 @@ function Sms() {
 
   return (
     <>
-       <Seo title="ERP | Azzunique" />
+      <Seo breadcrumb="School Management Software"
+        title="Aadishala School ERP Software: Book a Free Demo | Azzunique"
+        description="Aadishala ERP by Azzunique: fees, attendance, exams, timetable, payroll, GPS transport and a branded parent app for schools. Book a free live demo."
+      />
+
       <div className="font-sans bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white">
         {/* Header – same as before */}
 
@@ -223,11 +227,10 @@ function Sms() {
                 <span>AI-Powered School Automation & CBSE/ICSE Compliant</span>
               </div>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-tight sm:leading-none">
-                Smart Next-Gen{" "}
+                 School Management Software{" "}
                 <span className="bg-clip-text text-transparent bg-gradient-to-r from-brand-600 via-brand-700 to-indigo-600">
-                  School ERP Software
-                </span>{" "}
-                for Modern Institutions
+                  for Modern Schools
+                </span>
               </h1>
               <p className="mt-6 text-lg sm:text-xl text-slate-600 leading-relaxed font-normal max-w-3xl mx-auto">
                 Simplify school management from admission to alumni.

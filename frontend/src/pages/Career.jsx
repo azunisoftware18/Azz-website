@@ -205,7 +205,7 @@ function Career() {
       role: "Laravel Developer",
       photo: "/images/durgesh.jpeg",
     },
-    
+
     {
       name: "Dipendar",
       role: "Account Manager",
@@ -262,8 +262,10 @@ function Career() {
 
   return (
     <>
-
-     <Seo title="Careers | Azzunique" />
+      <Seo  breadcrumb="Blog"
+        title="Careers at Azzunique | Software Developer Jobs in Jaipur"
+        description="Join Azzunique in Jaipur. Open roles for frontend, backend and full stack developers. See current openings and apply today to grow with our team."
+      />
       <Header />
       <div className="min-h-screen bg-slate-50/80">
         {/* ===== HERO ===== */}
@@ -272,12 +274,11 @@ function Career() {
           <div className="absolute -bottom-40 -left-40 h-80 w-80 rounded-full bg-purple-100/30 blur-3xl" />
           <div className="relative max-w-7xl mx-auto px-6 text-center">
             <h1 className="text-slate-900 text-5xl md:text-7xl lg:text-8xl font-light leading-[1.1]">
-              Build The
+              Careers at 
               <br />
               <span className="font-semibold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">
-                Future
-              </span>{" "}
-              With Us
+                Azzunique
+              </span>
             </h1>
             <p className="text-slate-600 text-lg md:text-xl max-w-3xl mx-auto mt-6 leading-relaxed">
               We're building innovative digital products that impact millions.
@@ -367,7 +368,7 @@ function Career() {
           <div className="max-w-7xl mx-auto px-6">
             <div className="text-center mb-16">
               <span className="text-indigo-600 text-sm font-semibold uppercase tracking-wider">
-                 Our People
+                Our People
               </span>
 
               <h2 className="text-4xl md:text-5xl font-light text-slate-900 mt-2">

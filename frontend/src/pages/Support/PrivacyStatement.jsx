@@ -5,7 +5,10 @@ import Seo from "../../components/Seo";
 function PrivacyStatement() {
   return (
     <>
-      <Seo title="Privacy Statement | Azzunique" />
+      <Seo breadcrumb="Privacy Policy"
+        title="Privacy Policy | Azzunique"
+        description="Read how Azzunique Software Private Limited collects, uses and protects personal data shared through azzunique.com and our software products."
+      />
       <Header />
       <div className="min-h-screen bg-white text-[#10154d]">
         {/* Hero Section */}

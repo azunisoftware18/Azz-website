@@ -111,7 +111,11 @@ function BlogPage() {
   // ---------- Render ----------
   return (
     <>
-      <Seo title="Blog | Azzunique" canonicalPath="/blog" />
+      <Seo  breadcrumb="Blog"
+        title="Software, School ERP & Web Development | Azzunique"
+        description="Guides and tips on school management software, website development, mobile apps and business software from the Azzunique team in Jaipur, India."
+        canonicalPath="/blog"
+      />
       <Header />
 
       {/* ===== HERO ===== */}
@@ -119,7 +123,7 @@ function BlogPage() {
         <div className="absolute inset-0 opacity-10 bg-[url('https://www.infosys.com/content/dam/infosys-web/en/global-resource/media-resources/pattern-bg.png')] bg-cover bg-center" />
         <div className="relative max-w-7xl mx-auto px-5 text-center">
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight">
-            Our <span className="text-blue-400">Blogs</span>
+            Azzunique  <span className="text-blue-400">Blog</span>
           </h1>
           <p className="mt-4 text-lg sm:text-xl text-black max-w-2xl mx-auto">
             Explore our latest insights, stories, and thought leadership.

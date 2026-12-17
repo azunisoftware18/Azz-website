@@ -113,7 +113,10 @@ function WWD() {
 
   return (
     <>
-      <Seo title="What We Do | Azzunique" />
+      <Seo breadcrumb="What We Do"
+        title="IT Services in Jaipur: Website, App & ERP | Azzunique"
+        description="Website development, mobile apps, e-commerce, CRM and ERP, UI/UX design and school ERP software. See all IT services Azzunique offers from Jaipur."
+      />
       <Header />
 
       {/* ===== HERO ===== */}
@@ -203,10 +206,9 @@ function WWD() {
               <span className="h-px w-10 bg-[#3557ff]" />
             </div>
 
-            <h2 className="text-4xl font-light tracking-tight text-[#10154d] sm:text-5xl md:text-6xl">
-              We Offer a Wide Variety of{" "}
-              <span className="font-medium text-[#3557ff]">IT Services</span>
-            </h2>
+            <h1 className="text-4xl font-light tracking-tight text-[#10154d] sm:text-5xl md:text-6xl">
+              IT Services We Offer
+            </h1>
 
             <p className="mx-auto mt-5 max-w-2xl text-lg text-[#3c3c3c]">
               Everything your business needs under one roof.

@@ -148,7 +148,10 @@ function Pricing() {
 
   return (
     <>
-      <Seo title="Pricing | Azzunique" />
+      <Seo breadcrumb="Pricing"
+        title="Website Development Cost in Jaipur, Plans | Azzunique"
+        description="Website plans from Rs 4,999 for 5 pages and Rs 19,999 for 15 pages with CMS and SEO. Custom quotes for mobile apps and software. Compare plans."
+      />
       <Header />
 
       {/* =========================================================
@@ -174,12 +177,9 @@ function Pricing() {
                 </span>
               </div>
 
-              <h2 className="text-5xl font-light leading-[0.95] tracking-tight text-[#10154d] sm:text-6xl lg:text-7xl">
-                Plans That
-                <span className="block font-medium text-[#3557ff]">
-                  Fit Your Needs.
-                </span>
-              </h2>
+              <h1 className="text-5xl font-light leading-[0.95] tracking-tight text-[#10154d] sm:text-6xl lg:text-7xl">
+                Website and Software Pricing Plans
+              </h1>
             </div>
 
             {/* Description */}

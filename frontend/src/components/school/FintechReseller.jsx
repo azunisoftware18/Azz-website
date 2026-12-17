@@ -190,7 +190,10 @@ export default function FintechReseller() {
 
   return (
     <>
-      <Seo title="Fintech | Azzunique" />
+      <Seo breadcrumb="Fintech Software"
+        title="Fintech Software Development Company in Jaipur | Azzunique"
+        description="Fintech software for payments, settlements, KYC and API integrations. Launch your own fintech or reseller platform with Azzunique, a software company in Jaipur."
+      />
 
       <div className="min-h-screen overflow-hidden bg-white text-slate-800">
         {/* ===== NAVBAR ===== */}

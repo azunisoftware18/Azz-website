@@ -53,7 +53,6 @@ export default function Contact() {
         form_name: "contact",
       });
 
-
       setSuccess("Your enquiry has been submitted successfully.");
       setForm(initialForm);
     } catch (err) {
@@ -70,7 +69,11 @@ export default function Contact() {
 
   return (
     <>
-      <Seo title="Contact | Azzunique" canonicalPath="/contact" />
+      <Seo breadcrumb="Contact Us"
+        title="Contact Azzunique | Software Company in Jhotwara, Jaipur"
+        description=" Call +91 74120 66477 or email info@azzunique.com. Visit our office at Tara Nagar-A, Hari Nagar, Jhotwara, Jaipur. Mon to Sat, 10 AM to 6 PM."
+        canonicalPath="/contact"
+      />
       <Header />
 
       <main className="min-h-screen bg-[#f6f7fb] pt-32 pb-16">
@@ -84,9 +87,9 @@ export default function Contact() {
               </div> */}
 
               <h1 className="text-4xl font-semibold tracking-tight text-gray-900 sm:text-5xl lg:text-6xl">
-                Let's build something
-                <span className="block text-blue-600">amazing together.</span>
+                Contact Azzunique
               </h1>
+                {/* <span className="block text-blue-600"> Let's build something </span>amazing together. */}
 
               <p className="mt-6 max-w-2xl text-base leading-8 text-gray-500 sm:text-lg">
                 Have a project in mind or want to know more about our services?
